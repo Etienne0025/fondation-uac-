@@ -8,6 +8,11 @@ return new class extends Migration
 {
     public function up(): void
     {
+        // Déjà créée par 2026_09_11_210319_restructure_tdr_approbations
+        if (Schema::hasTable('tdr_approbations')) {
+            return;
+        }
+
         Schema::create('tdr_approbations', function (Blueprint $table) {
             $table->id();
             $table->foreignId('tdr_id')->constrained('tdrs')->cascadeOnDelete();

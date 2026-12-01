@@ -15,7 +15,7 @@ class AdminUserSeeder extends Seeder
             'prenom' => 'Principal',
             'email' => 'admin@fondationuac.org',
             'password' => Hash::make('12345678'), 
-            'role' => 'Administrateur',
+            'role' => 'administrateur',
             'poste' => '',
         ]);
     }
